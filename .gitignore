@@ -11,3 +11,19 @@ deployment/.private/
 .env
 .env.*
 deployment/*.json
+
+# Local datasets and internal documentation
+/data-v3/
+/deployment/README.md
+/docs/
+/architecture/
+/design/
+*.drawio
+*.puml
+*.mmd
+*[Aa]rchitecture*.md
+*[Tt]raining*.md
+*[Dd]esign*.md
+*[Ff]ine[Tt]uning*.md
+*[Ff]ine-[Tt]uning*.md
+*[Ff]ine_[Tt]uning*.md
