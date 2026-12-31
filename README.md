@@ -2,6 +2,12 @@
 
 ChhuPI masks sensitive information such as names, phone numbers, and bank account details in English, Hindi, and Hinglish messages.
 
+## Try ChhuPI
+
+[Open ChhuPI](https://chhupi-redaction.lemonpebble-87b96670.centralindia.azurecontainerapps.io)
+
+To request login credentials, email [19sanidhya@gmail.com](mailto:19sanidhya@gmail.com?subject=ChhuPI%20access%20request) with the subject **ChhuPI access request**.
+
 ## Before and after fine-tuning
 
 We evaluated ChhuPI on the same 750 synthetic messages before and after fine-tuning. Of the 639 messages containing sensitive information, **272 had a leak before fine-tuning and 9 had a leak afterward**.
