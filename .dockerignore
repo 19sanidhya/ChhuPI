@@ -1,0 +1,16 @@
+**
+!app.py
+!redaction/
+!redaction/*.py
+!redaction/ui.html
+!deployment/
+!deployment/Dockerfile
+!deployment/requirements.txt
+!deployment/serve.py
+!outputs/
+!outputs/base-test-and-finetune-20261212T161403.591283Z/
+!outputs/base-test-and-finetune-20261212T161403.591283Z/fine-tuning/
+!outputs/base-test-and-finetune-20261212T161403.591283Z/fine-tuning/20261212T162356.958900Z/
+!outputs/base-test-and-finetune-20261212T161403.591283Z/fine-tuning/20261212T162356.958900Z/adapter/
+!outputs/base-test-and-finetune-20261212T161403.591283Z/fine-tuning/20261212T162356.958900Z/adapter/adapter_config.json
+!outputs/base-test-and-finetune-20261212T161403.591283Z/fine-tuning/20261212T162356.958900Z/adapter/adapter_model.safetensors

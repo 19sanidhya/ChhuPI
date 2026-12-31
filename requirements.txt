@@ -1,0 +1,13 @@
+# Qwen training and inference
+torch==2.15.0
+transformers==5.24.1
+peft==0.22.0
+
+# Local API and browser UI
+fastapi==0.168.0
+uvicorn==0.56.0
+
+# Tests and formatting
+pytest==9.2.0
+ruff==0.17.6
+httpx==0.29.0

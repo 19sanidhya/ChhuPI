@@ -1,0 +1,13 @@
+.venv/
+outputs/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.deployment-secrets.json
+deployment/.private/
+
+.DS_Store
+.idea/
+.env
+.env.*
+deployment/*.json

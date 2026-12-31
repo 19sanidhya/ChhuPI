@@ -1,0 +1,4 @@
+transformers==5.24.1
+peft==0.22.0
+fastapi==0.168.0
+uvicorn==0.56.0

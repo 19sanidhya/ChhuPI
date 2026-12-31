@@ -1,0 +1,22 @@
+{
+  "model": "qwen",
+  "model_path": "../llm_models/Qwen3-1.7B",
+  "model_revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+  "data_dir": "data-v3",
+  "split": "dev",
+  "limit": null,
+  "seed": 42,
+  "max_tokens": 512,
+  "output_dir": "outputs",
+  "training": {
+    "sample_size": 7500,
+    "epochs": 1,
+    "micro_batch_size": 1,
+    "gradient_accumulation_steps": 4,
+    "max_seq_length": 1024,
+    "lora_rank": 16,
+    "lora_alpha": 32,
+    "learning_rate": 5e-05,
+    "warmup_timing_updates": 10
+  }
+}
